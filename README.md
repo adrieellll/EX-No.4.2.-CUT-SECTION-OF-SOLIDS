@@ -1,5 +1,5 @@
 # EX No.4.2. CUT SECTION OF SOLIDS
-## DATE:
+## DATE:03-12-2026
 
 ## AIM: 
 To create the solid model from given drawing and section the solid model
@@ -11,37 +11,21 @@ To create the solid model from given drawing and section the solid model
 4. 2.5 Mbps or faster download; 500 Kbps or faster upload 
 
 ## PROCEDURE:
-1.	Open new file and then select sketch icon.
-2.	Select the plane for sketching. 
-3.	Use sketching features (line, circle, arc, rectangle, polygon, etc.,) to draw the given sketch
+1. Open Fusion 360, start a sketch on the front plane, and draw a vertical center line.
+2. Draw the bottom base (1.366 wide, 0.148 high) and the thin stem (0.123 wide, 1.501 high).
+3. Draw the curved top bowl (diameter 2.113) and give it a wall thickness of 0.148.
+4. Click 'Finish Sketch' and use the 'Revolve' tool around the center line to make it 3D.
+5. Click Inspect > Section Analysis and drag the arrow to cut and see the inside view.
 
-![image](https://user-images.githubusercontent.com/113594316/198826239-a3d6ffd5-d409-46b0-ba88-3312e89e9834.png)
-
-4.	Use sketch modifying features (cut, trim, mirror, move, etc.,) to edit the sketch.
-
-![image](https://user-images.githubusercontent.com/113594316/198826244-f377f387-16af-4f89-a57d-1808083ce178.png)
-
-5.	Use inspect feature to measure the dimensions of sketch.
-
-![image](https://user-images.githubusercontent.com/113594316/198826250-0e2f4985-18d7-4a07-8b1e-9c9fab11ea41.png)
-
-6.	After finishing the sketch use finish sketch option to finalize the sketch.
-
-![image](https://user-images.githubusercontent.com/113594316/198826257-ccfcfd0c-040a-459e-bb9f-93c375f9177f.png)
-
-7.Use extrude option to convert 3D model from sketch
-
-![image](https://user-images.githubusercontent.com/113594316/198826270-d55912b8-0a02-4b36-acb2-02e9b4b328fd.png)
-
- 8.Use revolve option to convert 2D to 3D.
- 
- ![image](https://user-images.githubusercontent.com/113594316/198826282-7a4844a8-0cb2-4573-8940-9a60356b7d04.png)
 
 ## INPUT:
 
-![image](https://user-images.githubusercontent.com/113594316/199409656-c021c100-857a-4ae4-9752-9ae59465c9c2.png)
+<img width="640" height="618" alt="image" src="https://github.com/user-attachments/assets/8e7002f4-a70e-4bbd-a036-1682863c3b9a" />
+
 
 ## OUTPUT:
+<img width="620" height="571" alt="Screenshot 2026-12-03 215515" src="https://github.com/user-attachments/assets/283dfcfa-439a-4dae-bd9a-5236a18b0f89" />
+<img width="1002" height="702" alt="Screenshot 2026-12-03 193751" src="https://github.com/user-attachments/assets/451c90f8-0fd4-4e52-bd9c-5272aac7260b" />
 
 
 ## RESULT:
